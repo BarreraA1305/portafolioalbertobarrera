@@ -31,7 +31,7 @@ Todo el contenido vive en **`js/data.js`**. No necesitas tocar el HTML ni el Jav
 
    El botón **Descargar PDF** aparece en la tarjeta y en el detalle de cada actividad.
 6. El campo `marca` de `portada` es el nombre corto del logotipo. Cámbialo si quieres que diga otra cosa en el encabezado y el pie.
-7. Para usar el escudo oficial de la UADY, reemplaza el archivo `assets/img/escudo-uady.svg` por tu imagen (conserva el mismo nombre).
+7. Para usar el logotipo oficial de la UADY, reemplaza el archivo `assets/img/escudo-uady.svg` por tu imagen (conserva el mismo nombre).
 8. Ajusta la agrupación de `unidades` al temario real del curso si es necesario.
 9. Verifica que haya **mínimo 5 referencias** en formato APA.
 
@@ -86,7 +86,7 @@ Se genera **`dist/portafolio-single.html`** con el CSS, el JavaScript, el favico
 - [ ] Cada ADA permite descargar su PDF desde la tarjeta y desde el detalle.
 - [ ] El carrito muestra el aprendizaje obtenido y permite abrir los otros apartados.
 - [ ] “Finalizar compra” genera el ticket.
-- [ ] La portada tiene nombre, matrícula, profesor, curso, módulo, actividad, fecha y título.
+- [ ] La portada tiene nombre, matrícula, profesor, curso, actividad, fecha y título.
 - [ ] El resumen y la conclusión tienen una cuartilla cada uno.
 - [ ] Hay mínimo 5 referencias en APA.
 - [ ] Se ve bien en celular (desde 360 px) y en computadora, en modo claro y oscuro.

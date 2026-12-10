@@ -1110,12 +1110,16 @@ h1, h2, h3, h4, p { overflow-wrap: break-word; }
   border-bottom: 1px solid var(--border);
 }
 .uady-mark {
-  width: 46px;
-  height: 54px;
+  width: 120px;
+  height: auto;
+  max-height: 66px;
   flex: none;
   display: block;
   object-fit: contain;
   color: var(--uady-logo);
+}
+@media (prefers-color-scheme: dark) {
+  .uady-mark { background: #FFFFFF; padding: 5px; border-radius: 3px; }
 }
 .credential-univ {
   margin: 0;

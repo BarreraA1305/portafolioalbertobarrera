@@ -28,6 +28,9 @@ DIST = ROOT / "dist"
 OUTPUT = DIST / "portafolio-single.html"
 
 ASSET_RE = re.compile(r"assets/[A-Za-z0-9_./%\-]+")
+STYLES_RE = re.compile(r'<link rel="stylesheet" href="css/styles\.css(?:\?[^"]*)?">')
+DATA_RE = re.compile(r'<script src="js/data\.js(?:\?[^"]*)?"></script>')
+APP_RE = re.compile(r'<script src="js/app\.js(?:\?[^"]*)?" defer></script>')
 
 
 def data_uri(path: Path) -> str:
@@ -73,23 +76,19 @@ def main() -> int:
         print(f"Error: {error}", file=sys.stderr)
         return 1
 
-    stylesheet_link = '<link rel="stylesheet" href="css/styles.css">'
-    data_script = '<script src="js/data.js"></script>'
-    app_script = '<script src="js/app.js" defer></script>'
-
-    if stylesheet_link not in html:
+    if not STYLES_RE.search(html):
         print("Error: no se encontró el enlace a css/styles.css en index.html.", file=sys.stderr)
         return 1
-    if data_script not in html:
+    if not DATA_RE.search(html):
         print("Error: no se encontró el script js/data.js en index.html.", file=sys.stderr)
         return 1
-    if app_script not in html:
+    if not APP_RE.search(html):
         print("Error: no se encontró el script js/app.js en index.html.", file=sys.stderr)
         return 1
 
-    html = html.replace(stylesheet_link, "<style>\n" + css + "\n</style>", 1)
-    html = html.replace(data_script, "<script>\n" + data_js + "\n</script>", 1)
-    html = html.replace(app_script, "<script>\n" + app_js + "\n</script>", 1)
+    html = STYLES_RE.sub(lambda _: "<style>\n" + css + "\n</style>", html, count=1)
+    html = DATA_RE.sub(lambda _: "<script>\n" + data_js + "\n</script>", html, count=1)
+    html = APP_RE.sub(lambda _: "<script>\n" + app_js + "\n</script>", html, count=1)
 
     # Incrusta favicon e imágenes referenciadas desde el HTML, el CSS o data.js.
     html = inline_assets(html)

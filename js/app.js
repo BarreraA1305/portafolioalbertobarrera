@@ -235,7 +235,6 @@
       ["Matrícula", p.matricula],
       ["Profesor", p.profesor],
       ["Curso", p.curso],
-      ["Módulo", p.modulo],
       ["Actividad", p.actividad],
       ["Fecha de entrega", p.fecha]
     ];

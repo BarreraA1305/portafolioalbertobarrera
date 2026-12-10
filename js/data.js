@@ -15,33 +15,34 @@ window.PORTAFOLIO = {
     titulo: "Portafolio virtual de evidencias: la tienda de mis aprendizajes",
     marca: "Barrera",
     nombre: "Alberto Gabriel Barrera Carrillo",
-    matricula: "[COMPLETAR: matrícula]",
-    profesor: "[COMPLETAR: nombre del profesor]",
+    matricula: "23215676",
+    profesor: "Ing. Pamela Palacios Solís",
     curso: "Comercialización y servicio al cliente",
-    modulo: "[COMPLETAR: módulo]",
     actividad: "Portafolio virtual de evidencias (proyecto final)",
-    fecha: "8 de diciembre de 2026",
+    fecha: "10 de diciembre de 2026",
     facultad: "Facultad de Ingeniería Química",
     equipo: null
   },
 
   resumen:
-    `Este portafolio virtual reúne las evidencias y los aprendizajes de la asignatura Comercialización y servicio al cliente. Su propósito es mostrar, de forma organizada y crítica, cómo se diseñan y operan los canales de distribución, cómo se integra la omnicanalidad y de qué manera el merchandising y el servicio al cliente construyen valor para el consumidor.
+    `Este portafolio reúne los trabajos y actividades que realicé durante la asignatura de Comercialización y servicio al cliente. A través de ellos, se puede observar lo que aprendí sobre los canales de distribución, la omnicanalidad, el merchandising y la importancia del servicio al cliente dentro de una empresa.
 
-    A lo largo del curso analicé casos reales y cercanos. El estudio de Grupo Jumex permitió entender la distribución intensiva y el conflicto entre canales; el diseño de canal para Walmart y la evaluación ponderada de alternativas para INDIO 0.0 mostraron que cada decisión implica equilibrar cobertura, costo y control. La integración entre P&G y Walmart ejemplificó cómo la confianza y los acuerdos pueden sustituir a la propiedad. En la unidad de omnicanalidad, el caso RetailMax evidenció el costo de trabajar con inventarios aislados y el valor de un sistema centralizado; la visita a Maxicarne, Dunosusa y Niplito permitió comparar formatos minoristas reales de Mérida. El análisis de merchandising de Lacoste y el estudio de servicio de Mítica completaron la mirada al punto de venta y al cliente.
+    Durante el curso tuve la oportunidad de analizar diferentes empresas y situaciones que me ayudaron a comprender mejor cómo funcionan estos conceptos en la práctica. Por ejemplo, con Grupo Jumex pude conocer más sobre la distribución intensiva y los problemas que pueden surgir entre distintos canales. Los ejercicios relacionados con Walmart e INDIO 0.0 me permitieron entender que elegir un canal de distribución requiere tomar en cuenta aspectos como los costos, la cobertura y el control que desea mantener una empresa. De igual manera, el caso de colaboración entre P&G y Walmart mostró la importancia de la comunicación y los acuerdos entre empresas.
 
-    Los principales logros fueron aprender a diagnosticar problemas de canal con criterios claros, proponer mejoras justificadas y reconocer que la distribución y el servicio no son áreas aisladas: forman una sola experiencia. También fortalecí la investigación, el trabajo en equipo y la comunicación de ideas.
+    En el tema de omnicanalidad, el caso RetailMax me ayudó a identificar las dificultades que aparecen cuando una empresa no tiene bien integrados sus inventarios y canales de venta. También, las visitas a Maxicarne, Dunosusa y Niplito fueron una oportunidad para observar cómo se aplican estos conceptos en establecimientos que forman parte de nuestro entorno. Finalmente, los análisis de merchandising de Lacoste y del servicio al cliente de Mítica permitieron conocer otros factores que influyen en la decisión de compra y en la experiencia del consumidor.
 
-    Más que acumular actividades, este portafolio demuestra un cambio de perspectiva: comprender al consumidor y diseñar el camino del producto hasta él son decisiones estratégicas que determinan la competitividad de una empresa.`,
+    En general, estos trabajos me ayudaron a desarrollar una mejor capacidad de análisis, investigación y trabajo en equipo. Sobre todo, aprendí a observar las actividades comerciales desde otra perspectiva, entendiendo que detrás de cada producto que encontramos en una tienda existe una serie de decisiones que buscan hacerlo llegar al consumidor de la mejor manera posible.`,
 
   conclusion:
-    `El curso de Comercialización y servicio al cliente me dejó una idea central: el valor no está solo en el producto, sino en el camino que recorre hasta el consumidor y en la experiencia que lo acompaña. Las actividades me obligaron a pasar de la teoría a casos concretos, y eso hizo que los conceptos se volvieran herramientas.
+    `Al finalizar esta asignatura, considero que uno de los aprendizajes más importantes fue comprender que la comercialización va mucho más allá de vender un producto. Detrás de cada compra existen decisiones relacionadas con la distribución, la disponibilidad de los productos, la forma en que se presentan y, por supuesto, la atención que recibe el cliente.
 
-    Aprendí que el diseño de canales es una decisión estratégica. Jumex, Walmart, INDIO 0.0, P&G y RetailMax mostraron que cobertura, costo, control y experiencia rara vez se maximizan al mismo tiempo; el reto es elegir con criterios y medir las consecuencias. La matriz ponderada fue especialmente útil para ordenar esa complejidad. También comprendí que la omnicanalidad no consiste en tener muchos canales, sino en integrarlos para que el cliente viva una sola experiencia.
+    A lo largo del curso, los diferentes casos y actividades me permitieron entender mejor cómo funcionan estas decisiones dentro de las empresas. Analizar a Jumex, Walmart, INDIO 0.0, P&G y RetailMax me ayudó a darme cuenta de que no existe una única forma de distribuir un producto, ya que cada empresa debe encontrar una alternativa que se adapte a sus necesidades y a las de sus consumidores. También aprendí que la omnicanalidad no se trata simplemente de vender por diferentes medios, sino de lograr que todos ellos trabajen de manera coordinada y faciliten la experiencia de compra.
 
-    Las visitas a tiendas y el análisis de merchandising me enseñaron a observar el punto de venta con otros ojos: la ubicación, el surtido, la exhibición y la atención comunican la propuesta de valor. El estudio de servicio de Mítica me recordó que la calidad se juega en la brecha entre lo prometido y lo entregado.
+    Por otra parte, las visitas a los establecimientos y los ejercicios de merchandising me permitieron relacionar los temas vistos en clase con situaciones que podemos observar todos los días. Aprendí a prestar más atención a aspectos que antes podían pasar desapercibidos, como la distribución de los productos, su exhibición, la organización de los espacios y la manera en que el personal atiende a los clientes. El análisis del servicio de Mítica también me hizo reflexionar sobre cómo una buena atención puede influir en la percepción que una persona tiene de un negocio y en sus ganas de regresar.
 
-    En lo personal, el trabajo en equipo, la investigación y la exposición de ideas fueron tan formativos como el contenido. Me llevo la convicción de que escuchar al consumidor y cuidar cada punto de contacto son la base de una relación comercial duradera. Este portafolio es la evidencia de ese proceso y una invitación a seguir observando la tienda, el canal y al cliente con mirada crítica.`,
+    Además de los conocimientos de la materia, considero que las actividades también me ayudaron a mejorar en aspectos como la investigación, la organización del trabajo y la colaboración con mis compañeros. Hubo ejercicios que requirieron analizar información, comparar alternativas y justificar nuestras propuestas, lo que me permitió desarrollar una forma más crítica de abordar los problemas.
+
+    Me quedo con la idea de que una empresa no solamente debe preocuparse por tener un buen producto, sino también por hacerlo llegar al lugar adecuado, presentarlo correctamente y ofrecer una buena experiencia a quien lo compra. Son detalles que, en conjunto, pueden marcar una gran diferencia. Este portafolio representa una parte de todo ese aprendizaje y de cómo fui relacionando los conocimientos de la materia con el funcionamiento real de las empresas.`,
 
   unidades: [
     { id: "u1", nombre: "Unidad 1. Logística y diseño de canales", icono: "ruta" },
