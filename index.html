@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio virtual de evidencias de Comercialización y servicio al cliente: una tienda en línea donde cada ADA es un producto y cada aprendizaje es lo que te llevas.">
+  <meta name="theme-color" content="#1E1E22">
+  <title>Portafolio & Co. · Comercialización y servicio al cliente</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Sprite de íconos: se reutilizan con <use href="#i-...">. Sin imágenes remotas. -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-cart" viewBox="0 0 24 24">
+      <path d="M3 4h2.2l2.3 10.4a1.5 1.5 0 0 0 1.5 1.2h7.8a1.5 1.5 0 0 0 1.4-1.1L20 7H6"/>
+      <circle cx="9.5" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+      <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 17v3h16v-3"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M20 12H5"/><path d="m11 18-6-6 6-6"/>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M5 5l14 14M19 5 5 19"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24">
+      <path d="M4 7h16M9 7V4.8h6V7M6.5 7l.9 13h9.2l.9-13M10 11v5.5M14 11v5.5"/>
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24">
+      <path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Z"/>
+      <path d="M9.5 20v-5h5v5"/>
+    </symbol>
+    <symbol id="i-route" viewBox="0 0 24 24">
+      <circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/>
+      <path d="M8.4 6H14a3.6 3.6 0 0 1 0 7.2H9.6A3.6 3.6 0 0 0 9.6 20H15"/>
+    </symbol>
+    <symbol id="i-person" viewBox="0 0 24 24">
+      <circle cx="12" cy="8.2" r="3.4"/><path d="M5.2 20a6.8 6.8 0 0 1 13.6 0"/>
+    </symbol>
+    <symbol id="i-seal" viewBox="0 0 24 24">
+      <path d="m12 2.8 2.5 1.9 3.1-.2.9 3 2.5 1.9-1.2 2.9 1.2 2.9-2.5 1.9-.9 3-3.1-.2L12 21.7l-2.5-1.8-3.1.2-.9-3L3 15.2l1.2-2.9L3 9.4l2.5-1.9.9-3 3.1.2Z"/>
+      <path d="m8.5 12 2.4 2.4 4.6-4.8"/>
+    </symbol>
+    <symbol id="i-print" viewBox="0 0 24 24">
+      <path d="M7 8V3h10v5"/><path d="M7 17H4.5A1.5 1.5 0 0 1 3 15.5v-6A1.5 1.5 0 0 1 4.5 8h15A1.5 1.5 0 0 1 21 9.5v6a1.5 1.5 0 0 1-1.5 1.5H17"/>
+      <path d="M7 14h10v7H7Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <p class="topbar-info" id="topbar-info">UADY · Facultad de Ingeniería Química · Curso Comercialización y servicio al cliente</p>
+      <nav class="topbar-links" aria-label="Enlaces del portafolio">
+        <a href="#inicio">Mi portafolio</a>
+        <a href="#conclusion" data-action="refs">Referencias</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Encabezado -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" id="logo" href="#inicio" aria-label="Barrera &amp; Co., ir al inicio"><span class="logo-name" id="logo-marca">Barrera</span> <span class="logo-co">&amp; Co.</span></a>
+
+      <nav class="main-nav" aria-label="Pestañas del portafolio">
+        <a href="#inicio" data-tab="inicio">Inicio</a>
+        <a href="#portada" data-tab="portada">Portada</a>
+        <a href="#resumen" data-tab="resumen">Resumen</a>
+        <a href="#adas" data-tab="adas">ADAs</a>
+        <a href="#conclusion" data-tab="conclusion">Conclusión</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn search-toggle" id="search-toggle" aria-label="Abrir buscador de actividades" aria-expanded="false" aria-controls="header-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+
+        <div class="header-search" id="header-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="search-input" type="search" placeholder="Buscar ADA…" aria-label="Buscar actividades de aprendizaje por nombre o tema" autocomplete="off">
+        </div>
+
+        <a class="icon-btn" href="#portada" aria-label="Ver los datos del autor">
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+        </a>
+
+        <button type="button" class="cart-btn" id="cart-toggle" aria-label="Abrir carrito: 0 aprendizajes" aria-haspopup="dialog">
+          <span class="cart-icon-wrap">
+            <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+            <span class="count" id="cart-count" aria-live="polite">0</span>
+          </span>
+          <span class="cart-text">
+            <strong>Carrito</strong>
+            <span id="cart-total-label">0 aprendizajes</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+
+    <!-- ============ PESTAÑA INICIO ============ -->
+    <section id="inicio" class="tab-panel" aria-labelledby="titulo-inicio">
+      <h1 class="sr-only" id="titulo-inicio">Inicio: portafolio de evidencias de Comercialización y servicio al cliente</h1>
+
+      <div class="home-grid">
+        <!-- Tabla de contenido por unidades -->
+        <aside class="category-panel" id="category-panel" aria-labelledby="unidades-title">
+          <button type="button" class="explore-toggle" id="explore-toggle" aria-expanded="false" aria-controls="explore-list">
+            <span>Explorar unidades</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+          </button>
+          <h2 id="unidades-title">Explorar unidades</h2>
+          <p class="category-kicker">Tabla de contenido</p>
+          <ul class="explore-list" id="explore-list"></ul>
+          <p class="category-foot"><span data-bind="ada-count">10</span> actividades · <span data-bind="unit-count">3</span> unidades</p>
+        </aside>
+
+        <!-- Héroe con carrusel -->
+        <section class="hero" aria-roledescription="carrusel" aria-label="Bienvenida al portafolio">
+          <div class="hero-viewport">
+            <article class="hero-slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+              <div class="hero-copy">
+                <p class="hero-eyebrow"><span></span>Colección completa del curso</p>
+                <p class="hero-number"><span data-bind="ada-count">10</span> <em>ADAs</em></p>
+                <h2 class="hero-title">Mi portafolio de evidencias</h2>
+                <p class="hero-desc">Canales, omnicanalidad, merchandising y servicio al cliente: cada actividad es un producto y cada aprendizaje es lo que te llevas.</p>
+                <a class="btn btn-light" href="#adas">Ver todas las ADAs
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                </a>
+              </div>
+              <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <circle cx="160" cy="160" r="132" opacity=".22"/>
+                  <circle cx="160" cy="160" r="104" opacity=".32"/>
+                  <path d="M58 244V130l102-58 102 58v114" opacity=".55"/>
+                  <path d="M78 244v-84h164v84M58 244h204" opacity=".35"/>
+                  <path d="M118 244v-54h46v54M196 160h28v38h-28z" opacity=".62"/>
+                  <path d="M122 166h38M122 184h38" opacity=".5"/>
+                  <path d="M58 130h204" opacity=".55"/>
+                  <circle cx="160" cy="160" r="7" fill="currentColor" opacity=".8"/>
+                </svg>
+                <span class="hero-art-label">UADY · 2026</span>
+              </div>
+            </article>
+
+            <article class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" hidden>
+              <div class="hero-copy">
+                <p class="hero-eyebrow"><span></span>Producto destacado</p>
+                <p class="hero-number hero-number--sm">ADA 2</p>
+                <h2 class="hero-title">Grupo Jumex: distribución que da vida</h2>
+                <p class="hero-desc">Cobertura intensiva, canales directos y mayoreo: el caso que muestra por qué la distribución también es una ventaja competitiva.</p>
+                <button type="button" class="btn btn-light" data-action="detail" data-id="ada2">Conocer la ADA 2
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                </button>
+              </div>
+              <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M128 88h64v22c0 8 10 14 10 30v92a18 18 0 0 1-18 18h-48a18 18 0 0 1-18-18v-92c0-16 10-22 10-30Z"/>
+                  <path d="M128 88c0 10 14 16 32 16s32-6 32-16M136 152h48M136 176h48M136 200h30"/>
+                  <path d="M76 96c-16 52-16 116 12 158M244 96c16 52 16 116-12 158" opacity=".4"/>
+                  <circle cx="160" cy="72" r="7" fill="currentColor" opacity=".8"/>
+                  <path d="M160 79v9" opacity=".6"/>
+                </svg>
+                <span class="hero-art-label">1 aprendizaje</span>
+              </div>
+            </article>
+
+            <article class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" hidden>
+              <div class="hero-copy">
+                <p class="hero-eyebrow"><span></span>Novedad en omnicanalidad</p>
+                <p class="hero-number hero-number--sm">ADA 7</p>
+                <h2 class="hero-title">RetailMax: un solo inventario</h2>
+                <p class="hero-desc">Del multicanal aislado a la omnicanalidad: cómo la consulta de stock en tiempo real cambia la experiencia del cliente.</p>
+                <button type="button" class="btn btn-light" data-action="detail" data-id="ada7">Conocer la ADA 7
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                </button>
+              </div>
+              <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <circle cx="86" cy="100" r="26"/><circle cx="234" cy="100" r="26"/>
+                  <circle cx="86" cy="228" r="26"/><circle cx="234" cy="228" r="26"/>
+                  <circle cx="160" cy="164" r="34"/>
+                  <path d="M110 108l22 22M210 108l-22 22M110 220l22-22M210 220l-22-22" opacity=".6"/>
+                  <path d="M86 126v76M234 126v76" opacity=".35"/>
+                  <circle cx="160" cy="164" r="8" fill="currentColor" opacity=".85"/>
+                </svg>
+                <span class="hero-art-label">Stock en tiempo real</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="hero-controls">
+            <button type="button" class="round-btn" id="hero-prev" aria-label="Diapositiva anterior">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+            </button>
+            <div class="hero-dots" id="hero-dots" role="group" aria-label="Elegir diapositiva">
+              <button type="button" class="hero-dot is-active" aria-label="Ir a la diapositiva 1" aria-current="true"></button>
+              <button type="button" class="hero-dot" aria-label="Ir a la diapositiva 2"></button>
+              <button type="button" class="hero-dot" aria-label="Ir a la diapositiva 3"></button>
+            </div>
+            <button type="button" class="round-btn" id="hero-next" aria-label="Diapositiva siguiente">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Banners laterales -->
+        <div class="promo-stack">
+          <a class="promo promo-blue" href="#resumen">
+            <span class="promo-tag">Novedad</span>
+            <div class="promo-copy">
+              <h2>Lee el resumen</h2>
+              <p>El propósito del portafolio y los logros del curso en una cuartilla.</p>
+            </div>
+            <span class="promo-arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+            <svg class="promo-art" viewBox="0 0 160 160" aria-hidden="true"><path d="M32 36h70v92H32zM46 52h42M46 68h42M46 84h30" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M102 60h24v68h-24" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </a>
+          <a class="promo promo-orange" href="#portada">
+            <span class="promo-tag">El autor</span>
+            <div class="promo-copy">
+              <h2>Conoce al autor</h2>
+              <p>La portada reúne los datos del proyecto y del curso.</p>
+            </div>
+            <span class="promo-arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+            <svg class="promo-art" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="58" r="22" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M36 132a44 44 0 0 1 88 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Actividades del curso -->
+      <section class="bestsellers" aria-labelledby="best-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selección del curso</p>
+            <h2 id="best-title">Actividades del curso</h2>
+          </div>
+          <div class="rail-controls">
+            <button type="button" class="round-btn round-btn--dark" id="best-prev" aria-label="Ver actividades anteriores">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+            </button>
+            <button type="button" class="round-btn round-btn--dark" id="best-next" aria-label="Ver más actividades">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="rail" id="best-rail" tabindex="0" aria-label="Carrusel de actividades de aprendizaje"></div>
+      </section>
+    </section>
+
+    <!-- ============ PESTAÑA PORTADA ============ -->
+    <section id="portada" class="tab-panel" aria-labelledby="titulo-portada" hidden>
+      <div class="tab-head">
+        <p class="eyebrow">Credencial del autor</p>
+        <h1 id="titulo-portada">Portada</h1>
+        <p class="lede">Los datos del proyecto, del curso y de quien firma este portafolio, presentados como la etiqueta de una gran marca.</p>
+      </div>
+
+      <div class="credential">
+        <div class="credential-main">
+          <div class="credential-brand">
+            <img class="uady-mark" src="assets/img/escudo-uady.svg" alt="Escudo de la Universidad Autónoma de Yucatán" width="46" height="54">
+            <div>
+              <p class="credential-univ">Universidad Autónoma de Yucatán</p>
+              <p class="credential-fac" id="portada-facultad"></p>
+            </div>
+          </div>
+
+          <p class="credential-kicker" id="portada-actividad"></p>
+          <h2 class="credential-title" id="portada-titulo"></h2>
+
+          <dl class="credential-data" id="portada-datos"></dl>
+
+          <div class="credential-actions">
+            <a class="btn btn-primary" href="#adas">Ir a las actividades
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#resumen">Leer el resumen</a>
+          </div>
+        </div>
+
+        <aside class="credential-tag" aria-label="Etiqueta decorativa del portafolio">
+          <p class="tag-label">Portafolio &amp; Co.</p>
+          <div class="barcode" id="barcode"></div>
+          <p class="barcode-text" id="barcode-text">UADY · 2026</p>
+          <div class="tag-seal"><svg class="icon" aria-hidden="true"><use href="#i-seal"/></svg><span>Evidencia<br>verificada</span></div>
+          <p class="tag-note">Hecho en Mérida, Yucatán.<br>Comercialización y servicio al cliente.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PESTAÑA RESUMEN ============ -->
+    <section id="resumen" class="tab-panel" aria-labelledby="titulo-resumen" hidden>
+      <div class="tab-head">
+        <p class="eyebrow">Una cuartilla</p>
+        <h1 id="titulo-resumen">Resumen</h1>
+        <p class="lede">El propósito de este portafolio y los principales logros obtenidos durante el curso.</p>
+      </div>
+
+      <div class="resumen-grid">
+        <article class="prose" id="resumen-texto"></article>
+
+        <aside class="stats-card" aria-labelledby="stats-title">
+          <h2 id="stats-title">Datos del portafolio</h2>
+          <dl class="stats-list">
+            <div><dt>Actividades</dt><dd id="stat-adas">0</dd></div>
+            <div><dt>Unidades</dt><dd id="stat-unidades">0</dd></div>
+            <div><dt>Referencias</dt><dd id="stat-referencias">0</dd></div>
+          </dl>
+          <a class="btn btn-light btn-block" href="#adas">Ver las ADAs en la tienda</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PESTAÑA ADAS ============ -->
+    <section id="adas" class="tab-panel" aria-labelledby="titulo-adas" hidden>
+      <div class="tab-head tab-head--row">
+        <div>
+          <p class="eyebrow">La tienda del curso</p>
+          <h1 id="titulo-adas">ADAs</h1>
+          <p class="lede">Cada actividad muestra su primera diapositiva, su detalle completo y el PDF original para descargar.</p>
+        </div>
+      </div>
+
+      <div class="store-layout">
+        <aside class="store-filter" aria-labelledby="filter-title">
+          <h2 id="filter-title">Unidades</h2>
+          <ul id="unit-filter"></ul>
+        </aside>
+
+        <div class="store-content">
+          <div class="store-toolbar">
+            <p class="results-count" id="results-count" aria-live="polite">10 actividades</p>
+          </div>
+
+          <div class="product-grid" id="ada-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PESTAÑA CONCLUSIÓN ============ -->
+    <section id="conclusion" class="tab-panel" aria-labelledby="titulo-conclusion" hidden>
+      <div class="tab-head">
+        <p class="eyebrow">Cierre del recorrido</p>
+        <h1 id="titulo-conclusion">Conclusión</h1>
+        <p class="lede">Los aprendizajes más significativos del curso y de sus actividades.</p>
+      </div>
+
+      <div class="conclusion-grid">
+        <article class="prose" id="conclusion-texto"></article>
+      </div>
+
+      <section class="references" id="referencias" aria-labelledby="refs-title">
+        <div class="references-head">
+          <div>
+            <p class="eyebrow">Formato APA · 7.ª edición</p>
+            <h2 id="refs-title">Referencias</h2>
+          </div>
+          <a class="btn btn-outline" href="#inicio">Volver al inicio
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </a>
+        </div>
+        <p class="warning" id="ref-warning" role="status" hidden>Faltan referencias: la rúbrica pide mínimo 5.</p>
+        <ol class="references-list" id="references-list"></ol>
+      </section>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand"><span class="logo-name" id="footer-marca">Barrera</span> <span class="logo-co">&amp; Co.</span></p>
+        <p>Portafolio virtual de evidencias · Comercialización y servicio al cliente</p>
+      </div>
+      <p class="footer-note">Universidad Autónoma de Yucatán · <span id="footer-facultad">Facultad de Ingeniería Química</span><br>Numeración oficial del curso: ADAs 1–5, 7–10 y Participación.</p>
+    </div>
+  </footer>
+
+  <!-- Carrito -->
+  <div class="backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-panel" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">Tu selección</p>
+        <h2 id="cart-title">Carrito de aprendizajes</h2>
+      </div>
+      <button type="button" class="icon-btn" id="cart-close" aria-label="Cerrar carrito">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+
+    <p class="cart-help">Cada ADA que agregas se convierte en <strong>1 aprendizaje</strong>. Aquí ves el aprendizaje obtenido y puedes expandir los demás apartados.</p>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-empty" id="cart-empty">
+      <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+      <p>Tu carrito está vacío. Ve a ADAs y agrega actividades para ver tus aprendizajes.</p>
+      <button type="button" class="btn btn-primary" data-action="go-adas">Ir a las ADAs</button>
+    </div>
+
+    <div class="cart-foot" id="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">0 aprendizajes</strong>
+      </div>
+      <div class="cart-mini-actions">
+        <button type="button" class="linklike linklike--muted" id="clear-cart">Vaciar carrito</button>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="checkout">Finalizar compra</button>
+      <p class="cart-foot-note">Al finalizar se genera un ticket con el resumen de tus aprendizajes.</p>
+    </div>
+  </aside>
+
+  <!-- Modal de detalle -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-card" id="modal-card" role="document"></div>
+  </div>
+
+  <!-- Ticket de compra -->
+  <div class="modal ticket-modal" id="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="ticket-title" hidden>
+    <div class="modal-backdrop" data-close="ticket"></div>
+    <div class="ticket-wrap">
+      <div class="ticket" id="ticket"></div>
+      <div class="ticket-actions">
+        <button type="button" class="btn btn-light" id="ticket-print">
+          <svg class="icon" aria-hidden="true"><use href="#i-print"/></svg>
+          Imprimir o guardar como PDF
+        </button>
+        <button type="button" class="btn btn-outline btn-outline--light" id="ticket-continue">Seguir comprando</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

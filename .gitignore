@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Temporales
+*.tmp
+*.log
+~$*
+
+# Python
+__pycache__/
+*.pyc
+
+# La versión de un solo archivo se genera con build/build_single.py
+# Descomenta la siguiente línea si prefieres no versionarla.
+# dist/

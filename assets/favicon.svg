@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Portafolio & Co.">
+  <rect width="64" height="64" rx="12" fill="#D9531E"/>
+  <path d="M20 18h13.5c8 0 13 4.2 13 11.2 0 7.2-5.3 11.6-13.6 11.6H27V50h-7V18Zm7 6.1v10.7h6.1c4.2 0 6.6-1.9 6.6-5.5 0-3.5-2.4-5.2-6.6-5.2H27Z" fill="#fff"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 74" role="img" aria-label="Escudo de la Universidad Autónoma de Yucatán">
+  <path d="M32 3 58 13v25c0 16-11 27-26 33C17 65 6 54 6 38V13Z" fill="none" stroke="#C9A227" stroke-width="2.2"/>
+  <path d="M32 10.5 52.5 18v20c0 12.2-8.7 21.4-20.5 26.3C20.2 59.4 11.5 50.2 11.5 38V18Z" fill="none" stroke="#0B2A5B" stroke-width="1" opacity=".5"/>
+  <text x="32" y="34" text-anchor="middle" font-family="Barlow, Segoe UI, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1" fill="#C9A227">UADY</text>
+  <path d="M22 43h20" stroke="#C9A227" stroke-width="1.2" opacity=".65"/>
+  <circle cx="32" cy="50" r="1.6" fill="#C9A227"/>
+</svg>
